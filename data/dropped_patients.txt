@@ -1,0 +1,7 @@
+Workflow Started at:19:53:02.252458 
+Starting # of patients: 4955 
+Number of psych transfers (included in number below): 8 
+Patients not admitted to psych: 1772 
+Patients not meeting age criteria: 0 
+Number of null household incomes converted to mean: 86 
+Patients living > 35km from CNH: 615 

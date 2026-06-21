@@ -1,0 +1,183 @@
+index,rx_name,class
+143,acetaminophen,
+16,albuterol,
+165,AlOH/diphenhyd/lidocaine/MgOH/simeth topical,
+102,amitriptyline,antidepressant
+51,amLODIPine,
+142,amOXIcillin,
+84,amoxicillin-clavulanate,
+158,amOXIcillin-clavulanate,
+2,amphetamine-dextroamphetamine,add therapy
+5,ARIPiprazole,antipsychotic
+26,atomoxetine,antidepressant
+85,azithromycin,
+21,bacitracin topical,
+69,bacitracin-polymyxin B topical,
+96,beclomethasone,
+148,benzocaine-menthol topical,
+24,benztropine,
+175,bethanechol,
+151,buprenorphine-naloxone,MSUD
+83,buPROPion,antidepressant
+90,busPIRone,anxiolytic
+145,carbamide peroxide otic,
+8,cefuroxime,
+111,cephalexin,
+131,cetirizine,
+40,chlorproMAZINE,antipsychotic
+78,cholecalciferol,
+144,ciprofloxacin-dexamethasone otic,
+10,citalopram,antidepressant
+37,clindamycin,
+174,cloBAZam,adjunct
+100,clobetasol topical,
+128,clomiPRAMINE,antidepressant
+71,clonazePAM,anxiolytic
+6,cloNIDine,adjunct
+29,clotrimazole topical,
+147,cloZAPine,antipsychotic
+123,copper gluconate,
+135,cyanocobalamin,
+91,cyclobenzaprine,
+25,cyproheptadine,
+14,desmopressin,
+82,desvenlafaxine,antidepressant
+39,dexmethylphenidate,add therapy
+166,dextroamphetamine,add therapy
+127,diazePAM,anxiolytic
+12,diphenhydrAMINE,adjunct
+17,divalproex sodium,adjunct
+92,docusate,
+99,docusate-senna,
+171,dolutegravir,
+64,doxycycline,
+30,DULoxetine,antidepressant
+32,"emollients, topical",
+42,emtricitabine-tenofovir,
+157,enalapril,
+125,ergocalciferol,
+7,escitalopram,antidepressant
+138,estradiol,
+73,ethinyl estradiol-norelgestromin,
+150,ethinyl estradiol-norethindrone,
+33,ethinyl estradiol-norgestrel,
+162,ethosuximide,
+155,famotidine,
+66,ferrous sulfate,
+103,fexofenadine,
+44,fluconazole,
+1,fluoxetine,antidepressant
+86,FLUoxetine,antidepressant
+124,fluticasone,
+77,fluticasone nasal,
+121,fluticasone-salmeterol,
+146,fluticasone-vilanterol,
+47,fluvoxamine,antidepressant
+104,fluvoxaMINE,antidepressant
+120,formoterol-mometasone,
+139,fosfomycin,
+93,gabapentin,adjunct
+136,glucagon,
+3,guanfacine,add therapy
+87,guanFACINE,add therapy
+38,haloperidol,antipsychotic
+34,hydrocortisone topical,
+36,hydrOXYzine,adjunct
+62,ibuprofen,
+89,imipramine,
+50,insulin aspart,
+49,insulin detemir,
+112,insulin glargine (Lantus),
+113,insulin lispro (HumaLOG),
+72,ketoconazole topical,
+97,lacosamide,
+167,lamivudine-zidovudine,
+27,lamoTRIgine,adjunct
+70,lansoprazole,
+130,levETIRAcetam,adjunct
+170,levetiracetam,adjunct
+180,levOCARNitine,
+79,levothyroxine,
+137,liraglutide,
+15,lisdexamfetamine,add therapy
+18,lithium,bipolar therapy
+117,LIThium,bipolar therapy
+80,loratadine,
+75,lorazepam,anxiolytic
+115,LORazepam,anxiolytic
+46,lurasidone,antipsychotic
+108,magnesium citrate,
+9,melatonin,adjunct
+132,meloxicam,
+164,memantine,
+58,metFORMIN,
+11,methylphenidate,add therapy
+55,metroNIDAZOLE,
+140,midodrine,
+107,mineral oil,
+31,mirtazapine,antidepressant
+48,montelukast,
+116,multivitamin,
+126,multivitamin with minerals,
+160,"multivitamin, prenatal",
+114,mupirocin topical,
+177,nadolol,
+152,naloxone,
+154,naltrexone,MSUD
+74,nicotine,MSUD
+161,NIFEdipine,
+43,nitrofurantoin,
+159,Non-Formulary Med,
+153,norethindrone,
+68,nystatin topical,
+163,ocular lubricant,
+67,ofloxacin otic,
+19,olanzapine,antipsychotic
+76,OLANZapine,antipsychotic
+133,ondansetron,
+173,oseltamivir,
+13,oxcarbazepine,adjunct
+105,OXcarbazepine,adjunct
+134,paliperidone,antipsychotic
+61,paroxetine,antidepressant
+129,PARoxetine,antidepressant
+118,PHENobarbital,
+45,polyethylene glycol 3350,
+54,polyethylene glycol 3350 with electrolytes,
+60,prazosin,
+168,predniSONE,
+56,pregabalin,adjunct
+94,propranolol,
+122,propranoloL,
+20,quetiapine,antipsychotic
+88,QUEtiapine,antipsychotic
+65,raltegravir,
+181,ramelteon,
+22,ranitidine,
+110,riboflavin,
+4,risperidone,antipsychotic
+109,risperiDONE,antipsychotic
+106,rizatriptan,
+101,rufinamide,
+0,sertraline,antidepressant
+179,sevelamer,
+169,sirolimus,
+172,sodium chloride,
+52,sodium polystyrene sulfonate,
+176,spironolactone,
+156,sucralfate,
+149,sulfamethoxazole-trimethoprim,
+63,sumatriptan,
+53,tacrolimus,
+57,tapentadol,
+141,thiamine,
+28,topiramate,
+41,trazodone,antidepressant
+95,traZODone,antidepressant
+81,triamcinolone topical,
+59,valACYclovir,
+119,valproic acid,adjunct
+23,venlafaxine,antidepressant
+178,vortioxetine,antidepressant
+35,ziprasidone,antipsychotic
+98,zonisamide,

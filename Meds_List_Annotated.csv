@@ -1,0 +1,375 @@
+index,med_name,class
+93,ARIPiprazole 2 mg Tab,antipsychotic
+25,ARIPiprazole 5 mg Tab,antipsychotic
+212,AtoMOXetine 18 mg Cap,add therapy
+290,AtoMOXetine 25 mg Cap,add therapy
+123,AtoMOXetine 40 mg Cap,add therapy
+80,Bupropion HCl XL  150mg Tab,antidepressant
+73,Concerta 18 mg ER Tab,add therapy
+26,Concerta 27 mg ER Tab,add therapy
+8,Concerta 36 mg ER Tab,add therapy
+122,DULoxetine 20 mg Cap (delayed-release),antidepressant
+6,FLUoxetine 10 mg Cap,antidepressant
+98,FLUoxetine 4 mg/mL Oral Soln 120 mL,antidepressant
+314,FLUoxetine 4 mg/mL oral soln,antidepressant
+292,Focalin XR 10mg Cap,add therapy
+347,LIThium carbonate 150 mg Cap,bipolar therapy
+151,LIThium carbonate 300 mg Cap,bipolar therapy
+161,LIThium carbonate 300 mg ER Tab,bipolar therapy
+215,LIThium carbonate 450 mg ER Tab,bipolar therapy
+82,LORazepam,anxiolytic
+127,LORazepam 0.5 mg Tab,anxiolytic
+134,LORazepam 1 mg Tab,anxiolytic
+141,LORazepam 2 mg/mL INJ Soln 1 mL,anxiolytic
+87,Latuda 120 mg tab,antipsychotic
+86,Latuda 20 mg tab,antipsychotic
+99,Lurasidone 120 mg Tablet,antipsychotic
+119,OLANZapine,antipsychotic
+227,OLANZapine 10 mg INJ Powder,antipsychotic
+30,OLANZapine 10 mg Tab,antipsychotic
+128,OLANZapine 5 mg ODT,antipsychotic
+19,OLANZapine 5 mg Tab,antipsychotic
+31,OXcarbazepine 300 mg Tab,adjunct
+95,QUEtiapine,antipsychotic
+63,QUEtiapine 100 mg  Tab,antipsychotic
+129,QUEtiapine 100 mg Tab,antipsychotic
+68,QUEtiapine 25 mg Tab,antipsychotic
+322,Ritalin 10mg Tab,add therapy
+44,Ritalin LA 20 mg Cap,add therapy
+336,Sertraline 20 mg/mL Solution,add therapy
+326,Vyvanse (lisdexamfetamine),add therapy
+229,amitriptyline 10 mg Tab,antidepressant
+131,amphetamine-dextroamphetamine,add therapy
+48,amphetamine-dextroamphetamine 5 mg Tab,add therapy
+65,amphetamine-dextroamphetamine 5 mg XR Cap,add therapy
+109,amphetamine-dextroamphetamine XR 10 mg ER Cap,add therapy
+214,buPROPion-XL 150 mg ER Tab (24 hr),antidepressant
+276,busPIRone 10 mg Tab,anxiolytic
+297,chlorproMAZINE 25 mg Tab,adjunct
+348,citalopram 10 mg Tab,antidepressant
+303,citalopram 20 mg Tab,antidepressant
+15,cloNIDine,adjunct
+29,cloNIDine 0.1 mg Tab,adjunct
+204,clonazePAM 1 mg Tab,anxiolytic
+226,dexmethylphenidate 5 mg Tab,add therapy
+157,diazePAM 5 mg Tab,anxiolytic
+234,diazePAM 5 mg/5 mL Oral Soln UD,anxiolytic
+1,diphenhydrAMINE,anxiolytic
+357,diphenhydrAMINE 12.5 mg/5 mL Oral Liq 5 mL,anxiolytic
+183,diphenhydrAMINE 12.5 mg/5 mL Oral Liq 5mL,anxiolytic
+94,diphenhydrAMINE 25 mg Cap,anxiolytic
+142,diphenhydrAMINE 50 mg/mL INJ Soln 1 mL,anxiolytic
+312,diphenhydrAMINE 50 mg/mL Inj,anxiolytic
+18,divalproex sodium,adjunct
+220,divalproex sodium 125 mg EC Tab (delayed-release),adjunct
+343,divalproex sodium 125mg Cap (sprinkles),adjunct
+313,divalproex sodium 125mg EC Tab (delayed-release),adjunct
+20,divalproex sodium 250 mg EC Tab (delayed-release),adjunct
+37,divalproex sodium 250 mg ER (extended-release) Tab,adjunct
+349,divalproex sodium 250 mg ER Tab (extended-release),adjunct
+50,divalproex sodium 500 mg EC Tab (delayed-release),adjunct
+88,divalproex sodium 500 mg ER Tab (extended-release),adjunct
+7,divalproex sodium 500mg ER Tab (extended-release),adjunct
+280,escitalopram 1 mg/mL Oral Soln 240 mL,antidepressant
+72,escitalopram 10 mg,antidepressant
+114,escitalopram 10 mg Tab,antidepressant
+81,escitalopram 20 mg Tab,antidepressant
+309,escitalopram 5 mg Tab,antidepressant
+321,fluoxetine,antidepressant
+324,gabapentin,adjunct
+104,gabapentin 100 mg Cap,adjunct
+148,gabapentin 300 mg Cap,adjunct
+325,gabapentin 400 mg Cap,adjunct
+9,guanFACINE 1 mg ER Tab,add therapy
+66,guanFACINE 4 mg ER Tab,add therapy
+11,haloperidol,antipsychotic
+153,haloperidol 1 mg Tab,antipsychotic
+90,haloperidol 10 mg Tab,antipsychotic
+320,haloperidol 5 mg Tab,antipsychotic
+311,haloperidol 5mg/mL inj,antipsychotic
+213,haloperidol lactate 5 mg/mL INJ Soln 1 mL,antipsychotic
+62,hydrOXYzine HCL 25 mg Tab,anxiolytic
+132,hydrOXYzine HCl 10 mg Tab,anxiolytic
+338,hydrOXYzine HCl 2 mg/mL Oral Syr 473 mL,anxiolytic
+110,hydrOXYzine HCl 25 mg Tab,anxiolytic
+191,lamoTRIgine 1 mg/mL Oral Soln (CMPD),adjunct
+248,lamoTRIgine 100 mg Tab,adjunct
+162,lamoTRIgine 25 mg Tab,adjunct
+267,levETIRAcetam 100 mg/mL Oral Soln 473 mL,adjunct
+260,levETIRAcetam 15 mg/mL-NACL 0.54% IV Soln 100 mL (,adjunct
+281,lisdexamfetamine 30 mg Cap,add therapy
+21,lithium 300 mg Cap,bipolar therapy
+22,lithium 300 mg ER Tab,bipolar therapy
+92,lithium carbonate 300 mg Cap,bipolar therapy
+0,lorazepam,anxiolytic
+310,lorazepam 1 mg Tab,anxiolytic
+100,lurasidone 40 mg tablet,antipsychotic
+333,melatonin 1 mg Tab,adjunct
+255,melatonin 1 mg/mL Oral Liquid 59 mL,adjunct
+147,melatonin 1 mg/mL Oral Soln 60 mL,adjunct
+45,melatonin 1mg Tab,adjunct
+53,melatonin 3 mg Tab,adjunct
+158,melatonin 5 mg Tab,adjunct
+118,methylphenidate 18 mg ER Tab,add therapy
+146,methylphenidate 18 mg/24 hr ER Tab,add therapy
+91,methylphenidate 27 mg ER Tab,add therapy
+137,methylphenidate 27 mg/24 hr ER Tab,add therapy
+67,methylphenidate CD 20 mg Cap,add therapy
+136,midazolam,anxiolytic
+192,midazolam PF 1 mg/mL INJ Soln 2 mL,anxiolytic
+195,midazolam PF 5 mg/mL INJ Soln 1 mL (NAS and IM ONL,anxiolytic
+283,midazolam PF 5 mg/mL(IM & NAS ONLY) INJ Soln 2 mL,anxiolytic
+245,mirtazapine 15 mg Tab,anxiolytic
+323,olanzapine ZYDIS 5 mg,antipsychotic
+189,prochlorperazine 5 mg/mL INJ Soln 2 mL,antipsychotic
+16,quetiapine,antipsychotic
+150,risperiDONE,antipsychotic
+43,risperiDONE 0.25 mg ODT,antipsychotic
+225,risperiDONE 0.5 mg ODT,antipsychotic
+206,risperiDONE 1 mg ODT,antipsychotic
+46,risperiDONE 1 mg/mL oral soln,antipsychotic
+117,risperiDONE M 0.25 mg ODT,antipsychotic
+47,risperiDONE M 0.5 mg ODT,antipsychotic
+42,risperiDONE M 1 mg ODT,antipsychotic
+41,risperiDONE M 1 mg ODT + risperiDONE 0.25 mg ODT,antipsychotic
+327,sertraline,antidepressant
+254,sertraline 100 mg Tab,antidepressant
+52,sertraline 25 mg Tab,antidepressant
+155,sertraline 50 mg Tab,antidepressant
+60,topiramate,adjunct
+59,topiramate 6 mg/mL oral susp,adjunct
+125,traZODone,antidepressant
+69,traZODone 50 mg Tab,antidepressant
+190,valproate sodium 100 mg/mL INJ Soln 5 mL,adjunct
+120,valproic acid 50 mg/mL Oral Syr 480 mL,adjunct
+96,venlafaxine XR 75 mg ER Cap,antidepressant
+83,ziprasidone 20 mg Cap,antipsychotic
+373,ANES LR 1000 mL,
+361,Acetamin,
+107,Al hydroxide/Mg hydroxide/simethicone,
+279,Aquaphor 41% Top Oint 85 gm,
+210,Aquaphor Top Ointment 105 gm,
+368,Auto Diff,
+367,CBCD,
+364,CMP,
+317,Combivir 150 mg-300 mg Tab,
+299,Continuous EEG (Inpatient),
+239,Dextrose 5% 830 mL + sodium bicarbonate 150 mEq +,
+23,"Dextrose 5% with 0.45% NaCl 1,000 mL",
+13,Dextrose 5% with 0.45% NaCl 1000 mL,
+36,Dextrose 5% with 0.45% NaCl 1000 mL + potassium ch,
+196,Dextrose 5% with 0.45% NaCl 500 mL,
+200,"Dextrose 5% with 0.45% NaCl and KCl 20 mEq/L 1,000",
+121,Dextrose 5% with 0.45% NaCl intravenous solution 1,
+124,"Dextrose 5% with 0.9% NaCl 1,000 mL",
+27,Dextrose 5% with 0.9% NaCl 1000 mL,
+194,"Dextrose 5% with 0.9% NaCl and KCl 20 mEq/L 1,000",
+340,"Dextrose 5% with 0.9% NaCl intravenous solution 1,",
+135,Dextrose 5% with 0.9% NaCl intravenous solution 10,
+360,EKG - Tracing,
+202,EPINEPHrine 1 mg/mL INJ Soln 1 mL Ampule,
+251,EPINEPHrine PF 1 mg/mL INJ Soln 1 mL Ampule,
+168,EPINEPHrine/lidocaine/tetracaine topical,
+363,Ethanol,
+71,Home Med,
+230,L.E.T Top Soln 3 mL UD,
+199,Lactated Ringers IV BOLUS 500 mL,
+209,"Lactated Ringers inj 1,000 mL",
+115,Lo Loestrin Fe,
+365,Magnesium,
+54,Miralax,
+49,Non-Formulary Med,
+126,Omeprazole DR 20 mg Cap,
+38,Patient's Own Med,
+366,Phos,
+179,Phos-NaK 250 mg-280 mg-160 mg Packets,
+265,SARS2 NP,
+362,Salicylate,
+12,Sodium Chloride 0.9%,
+156,Sodium Chloride 0.9% IV BOLUS 1000 mL,
+257,Sodium Chloride 0.9% IV BOLUS 500 mL,
+185,Sodium Chloride 0.9% IV Soln 1000 mL,
+353,Sodium Chloride 0.9% inj,
+261,"Sodium Chloride 0.9% inj 1,000 mL",
+97,Sodium Chloride 0.9% intravenous solution,
+116,Sodium Chloride 0.9% intravenous solution 1000 mL,
+277,U Drg Scrn,
+264,Unasyn inj in NS,
+266,Urine Pregnancy Test perform POC,
+5,acetaminophen,
+205,acetaminophen 160 mg/5 mL Oral Susp UD,
+75,acetaminophen 325 mg Tab,
+278,acetaminophen 650 mg/20.3 mL Oral Liq UD,
+256,acetaminophen inj,
+154,"acetylcysteine INJ + Dextrose 5% 1,000 mL",
+235,acetylcysteine INJ + Dextrose 5% 112.05 mL,
+307,acetylcysteine INJ + Dextrose 5% 120 mL,
+271,acetylcysteine INJ + Dextrose 5% 138.82 mL,
+228,acetylcysteine INJ + Dextrose 5% 164.22 mL,
+305,acetylcysteine INJ + Dextrose 5% 180 mL,
+166,acetylcysteine INJ + Dextrose 5% 200 mL,
+295,acetylcysteine INJ + Dextrose 5% 32.25 mL,
+236,acetylcysteine INJ + Dextrose 5% 37.35 mL,
+272,acetylcysteine INJ + Dextrose 5% 46.27 mL,
+167,acetylcysteine INJ + Dextrose 5% 500 mL,
+306,acetylcysteine INJ + Dextrose 5% 60 mL,
+296,acetylcysteine INJ + Dextrose 5% 64.5 mL,
+240,acetylcysteine INJ + Dextrose 5% 74.7 mL,
+273,acetylcysteine INJ + Dextrose 5% 92.55 mL,
+294,acetylcysteine INJ + Dextrose 5% 96.75 mL,
+249,acetylcysteine INJ + Dextrose 5% 964.35 mL,
+105,acetylcysteine inj + Dextrose 5% 200 mL,
+106,acetylcysteine inj + Dextrose 5% 487.2 mL,
+160,activated charcoal 25 gm/120 mL Oral Susp UD,
+285,al hyd/mg hyd/sime 1200-1200-120mg/30mL Susp UD,
+3,albuterol,
+172,albuterol 2.5 mg/0.5 mL (0.5%) INH Neb UD,
+250,albuterol 2.5 mg/3 mL (0.083%) INH Neb UD,
+203,albuterol 5 mg/mL (0.5%) INH Soln 20 mL UD,
+252,albuterol 50 mg/60 mL-NS (0.083%) INH Syringe,
+17,albuterol 90 mcg/inh inhaler,
+253,albuterol HFA (Ventolin) 90 mcg/INH Aero 8 gm,
+341,albuterol HFA 90 mcg/INH Aero 8 gm,
+170,albuterol HFA Ventolin 90 mcg/INH Aero 8 gm,
+289,amLODIPine 5 mg Tab,
+223,amOXIcillin 500 mg Cap,
+300,amOXIcillin-clav 80 mg-11.4 mg/mL Oral Susp 100 mL,
+263,amOXIcillin-clav 875 mg-125 mg Tab,
+291,aspirin 81 mg Chew Tab,
+350,atropine 0.1 mg/mL INJ Soln 10 mL Syringe,
+33,azithromycin,
+274,azithromycin 250 mg Tab,
+182,azithromycin 500 mg Tab,
+269,bacitracin 500 units/gm Top Oint 1 gm Packet,
+354,bacitracin zinc 500 units/gm Top Oint 1 gm Packet,
+102,bacitracin zinc 500 units/gm Top Oint 15 gm,
+181,bacitracin zinc 500 units/gm Top Oint 28.4 gm,
+330,benzocaine-menthol 6 mg-10 mg Lozenge,
+89,benztropine 0.5 mg Tab,
+258,brivaracetam 10 mg/mL Oral Liquid 300 mL,
+232,ceFAZolin 1000 mg INJ Powder,
+233,ceFAZolin inj in D5W,
+222,cefOXitin inj in SWFI,
+34,cefTRIAXone,
+197,cefTRIAXone 2000 mg INJ Powder,
+275,cefTRIAXone 500 mg INJ Powder,
+216,cefTRIAXone inj in D5W,
+149,cephalexin,
+211,cetirizine 5 mg Tab,
+10,charcoal,
+372,cholecalciferol 2000 intl units Tab,
+188,clindamycin 150 mg/mL INJ Soln 2 mL,
+247,clindamycin inj in D5W,
+139,clotrimazole 1% Top Cre 15 gm,
+58,clotrimazole 1% topical cream  (15 gm),
+70,desmopressin 0.1 mg Tab,
+108,desmopressin acet 0.1 mg Tab,
+145,dexamethasone,exacerbator
+352,dexamethasone 2 mg Tab,exacerbator
+173,dexamethasone 4 mg/mL INJ Soln 5 mL,exacerbator
+359,dexamethasone 4 mg/mL INJ Soln 5 mL (For ED/UMC Us,exacerbator
+244,docusate sodium 10 mg/mL Oral Liq 473 mL,
+61,docusate-senna 50 mg-8.6 mg Tab,
+331,dolutegravir,
+329,dolutegravir 50 mg Tab,
+316,doxycycline 100 mg Cap,
+221,doxycycline hyclate 50 mg Cap,
+328,emtricitabine-tenofovir,
+369,emtricitabine-tenofovir 200 mg-300 mg Tab,
+342,famotidine,
+308,famotidine 10 mg/mL IV Soln 2 mL,
+286,famotidine 20 mg Tab,
+208,fentaNYL 50 mcg/mL INJ Soln 2 mL,
+76,ferrous sulfate (Elem) 65mg tab,
+40,fluconazole 100 mg Tab,
+193,flumazenil 0.1 mg/mL IV Soln 5 mL,
+84,fluticasone,
+4,fluticasone 44 mcg/inh inhaler (10.6 gm),
+133,fluticasone 50 mcg/INH Nasal Spr 16 gm,
+85,fluticasone HFA 44 mcg/INH Inhaler 10.6 gm,
+301,furosemide 10 mg/mL INJ Soln 2 mL,
+355,gadoterate meglumine 376.9 mg/mL INJ Soln 15 mL,
+74,griseofulvin ultramicrocrystalline 125 mg Tab,
+356,hyaluronidase 150 unit/mL INJ Soln 1 mL,
+2,ibuprofen,
+152,ibuprofen 100 mg/5 mL Oral Susp UD,
+24,ibuprofen 200 mg Tab,
+14,insulin aspart,
+55,insulin aspart 100 units/mL Inj (10 mL),
+334,insulin aspart flexpen,
+112,insulin detemir (Levemir)  100 units/mL Sub-Q INJ,
+56,insulin detemir 100 units/mL Inj (10 mL),
+335,insulin detemir flextouch pen,
+111,insulin lispro (HumaLOG) 100 units/mL Sub-Q INJ 3,
+57,insulin regular 100 units/mL Inj (3 mL),
+268,iohexol,
+224,iohexol 240 mg/mL INJ Soln 50 mL,
+177,iohexol 350 mg/mL INJ Soln 50 mL,
+298,iopamidol 76% (370 mg/mL) INJ Syringe 50 mL,
+144,ipratropium,
+171,ipratropium HFA 17 mcg/INH Aero 12.9 gm (ED/UMC ON,
+201,ipratropium brom 500 mcg/2.5 mL (0.02%) INH Neb,
+242,ketamine 10 mg/mL-NS IV Soln 5 mL Syringe (PICU/CI,exacerbator
+163,ketorolac,
+165,ketorolac 30 mg/mL INJ Soln 1 mL,
+184,lansoprazole 15 mg EC Cap,
+79,lansoprazole 3 mg/mL Oral Susp 300 mL,
+262,levOCARNitine inj,
+315,levonorgestrel,
+282,levothyroxine 25 mcg Tab,
+344,lidocaine 1% (10 mg/mL) INJ Soln 20 mL,
+370,lidocaine MPF 1% (10 mg/mL) INJ Soln 5 mL,
+270,lidocaine MPF 2% (20 mg/mL) INJ Soln 5 mL,
+143,lidocaine topical,
+187,"lidocaine-EPINEPHrine 1%-1:100,000 INJ Soln 20 mL",
+180,"lidocaine-EPINEPHrine 2%-1:100,000 INJ Soln 20 mL",
+319,loratadine 1 mg/mL Oral Syrup,
+103,loratadine 10 mg Tab,
+35,magnesium sulfate,
+186,magnesium sulfate 2 gm/50 mL-SWFI IV Soln,
+138,medroxyPROGESTERone 150 mg IM Susp 1 mL,
+32,metFORMIN 500 mg Tab,
+174,methylPREDNISolone sodi succ PF 40 mg INJ Powder,
+39,metroNIDAZOLE,
+198,metroNIDAZOLE 5 mg/mL IV Soln 100 mL,
+346,metroNIDAZOLE 500 mg Tab,
+217,metroNIDAZOLE inj,
+218,midodrine 5 mg Tab,
+219,montelukast 10 mg Tab,
+175,morphine sulfate PF 2 mg/mL INJ Soln 1 mL,
+304,naloxone,
+259,naloxone 400 mcg/mL INJ Soln 10 mL,
+351,naloxone inj 40000 mcg + Sodium Chloride 0.9% inj,
+28,ondansetron,
+164,ondansetron 2 mg/mL INJ Soln 2 mL,
+77,ondansetron 4 mg ODT,
+287,pantoprazole inj in NS,
+178,phenol 1.4% Oral Spray 177 mL,
+293,piperacillin-tazobactam (Iso-osmotic),
+101,polyethylene glycol 3350 Oral Powder 17 gm,
+241,potassium chloride 20 mEq ER Tab,
+238,potassium chloride-D5W Peripheral,
+51,prazosin 1 mg Cap,
+78,raNITIdine,
+337,raNITIdine 150 mg Tab,
+358,racemic EPINEPHrine 2.25% INH Neb 0.5 mL,
+371,raltegravir 100 mg Chew Tab,
+332,raltegravir 400 mg Tab,
+207,riboflavin 100 mg Tab,
+243,silver sulfADIAZINE 1% Top Cre 50 gm,
+237,sodium bicarb 1 mEq/mL (8.4%) IV Soln 50 mL Vial,
+130,sodium biphosphate-sodium phosphate,
+339,sodium chloride,
+176,sodium chloride flush 0.9% INJ Soln 10 mL (BD),
+113,spironolactone 25 mg Tab,
+302,sulfamethoxazole-trimethoprim-D5W,
+231,"tetanus & dipth toxoid, pertuss vacc >7 yrs IM Sus",
+159,"tetanus & dipth toxoid, pertuss vacc IM Susp 0.5 m",
+318,tetanus/diph/pertussis/acel (Tdap),
+140,tetanus/diphth/pertuss (Tdap) adult/adol,
+64,tiaGABine 12 mg Tab,
+169,ulipristal,
+345,ulipristal 30 mg Tab,
+246,vancomycin,
+288,vancomycin inj in D5W,
+284,zonisamide 100 mg Cap,

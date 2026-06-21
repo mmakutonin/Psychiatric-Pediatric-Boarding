@@ -1,0 +1,7 @@
+,time_to_psych_revisit,time_to_psych_readmit
+ED Length of Stay (hours),"1.00 (0.99, 1.01), P=0.67","0.99 (0.98, 1.00), P=0.19"
+Autism x ED LOS,"1.01 (0.99, 1.04), P=0.34","0.99 (0.97, 1.02), P=0.64"
+SUD x ED LOS,"1.01 (0.99, 1.03), P=0.37","1.03 (0.98, 1.08), P=0.22"
+Substance Use x ED LOS,"1.01 (0.99, 1.04), P=0.27","1.03 (1.00, 1.06), P=0.05"
+Suicide-Related Visit x ED LOS,"1.00 (0.99, 1.01), P=0.74","1.00 (0.99, 1.02), P=0.80"
+Psychotic Disease x ED LOS,"1.00 (0.98, 1.02), P=1.00","1.01 (0.99, 1.03), P=0.29"
